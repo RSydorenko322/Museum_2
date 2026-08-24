@@ -1,0 +1,646 @@
+<!doctype html>
+<html
+  lang="en"
+  class="page"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Museum</title>
+    <link
+      rel="icon"
+      href="/Museum_2/assets/logo-black-qzSd9mFw.png"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="src/scripts/main.js"
+      defer
+    ></script>
+    <link rel="stylesheet" crossorigin href="/Museum_2/assets/index-rNuWOZvq.css">
+  </head>
+  <body class="page__body">
+    <header class="header">
+      <div class="container">
+        <div class="top-bar header__top-bar">
+          <a
+            href="#"
+            class="top-bar__logo-link"
+          >
+            <img
+              src="data:image/png;base64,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"
+              alt="Museum Logo"
+              class="top-bar__logo"
+            />
+          </a>
+
+          <div class="top-bar__icons">
+            <a
+              href="#menu"
+              class="top-bar__icon top-bar__icon--menu"
+            >
+              <img
+                src="data:image/svg+xml,%3csvg%20width='30'%20height='30'%20viewBox='0%200%2030%2030'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3crect%20x='3'%20y='5'%20width='25'%20height='2'%20fill='%23F1F5F4'/%3e%3crect%20x='3'%20y='14'%20width='25'%20height='2'%20fill='%23F1F5F4'/%3e%3crect%20x='3'%20y='23'%20width='25'%20height='2'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+                alt="Museum Menu Button"
+                class="top-bar__icon-img"
+              />
+            </a>
+          </div>
+        </div>
+
+        <div class="header__flex-wrapper">
+          <div class="header__content">
+            <span class="header__dates">August 10 - November 10</span>
+            <h1 class="header__title">Art of the 19th - 20th centuries</h1>
+            <p class="header__description">
+              The contribution of Ukrainian artists to world culture of the
+              19th-20th centuries
+            </p>
+            <a
+              href="https://emuseum.ua/blog/top-10-muzeyiv-kyyeva"
+              class="header__buy-ticket-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Buy a Ticket
+            </a>
+            <span class="header__days-lg">10.08 - 10.10</span>
+          </div>
+          <div class="header__image-wrapper">
+            <img
+              src="/Museum_2/assets/header-image-CstGcCUR.png"
+              alt="Museum Main Image"
+              class="header__image"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <aside
+      class="menu page__menu"
+      id="menu"
+    >
+      <div class="container">
+        <div class="top-bar menu__top-bar">
+          <a
+            href="#"
+            class="top-bar__logo-link"
+          >
+            <img
+              src="data:image/png;base64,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"
+              alt="Museum Logo"
+              class="top-bar__logo"
+            />
+          </a>
+          <div class="top-bar__icons">
+            <a
+              href="#"
+              class="top-bar__icon top-bar__icon--close"
+            >
+              <img
+                src="data:image/svg+xml,%3csvg%20width='30'%20height='30'%20viewBox='0%200%2030%2030'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3crect%20x='4.41846'%20y='24.5718'%20width='29.0926'%20height='2.01976'%20transform='rotate(-45%204.41846%2024.5718)'%20fill='%23FFFFFF'/%3e%3crect%20x='5.42822'%20y='4'%20width='29.0926'%20height='2.01976'%20transform='rotate(45%205.42822%204)'%20fill='%23FFFFFF'/%3e%3c/svg%3e"
+                alt="Icon Close Menu"
+                class="top-bar__icon-img"
+              />
+            </a>
+          </div>
+        </div>
+
+        <div class="menu__wrapper-for-desktop">
+          <div class="menu__content">
+            <div class="menu__event-info">
+              <div class="menu__event-schedule">
+                <span class="menu__event-schedule-name">Today's schedule:</span>
+                <span class="menu__event-schedule-time">12:00 - 19:00</span>
+              </div>
+              <div class="menu__event-address">
+                <span class="menu__event-address-name">Address:</span>
+                <span class="menu__event-address-where">
+                  Kyiv, M. Hrushevskoho St., 6
+                </span>
+              </div>
+            </div>
+            <div class="nav menu__nav">
+              <ul class="nav__list">
+                <li class="nav__item">
+                  <a
+                    href="#exhibitions"
+                    class="nav__link"
+                  >
+                    Current Exhibitions
+                  </a>
+                </li>
+                <li class="nav__item">
+                  <a
+                    href="#events"
+                    class="nav__link"
+                  >
+                    Upcoming Events
+                  </a>
+                </li>
+                <li class="nav__item">
+                  <a
+                    href="#news"
+                    class="nav__link"
+                  >
+                    News
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <a
+              href="https://emuseum.ua/blog/top-10-muzeyiv-kyyeva"
+              class="menu__buy-ticket-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Buy a Ticket
+            </a>
+          </div>
+          <img
+            src="/Museum_2/assets/header-image-menu-ZcRLgXlq.png"
+            alt="Header Image Menu"
+            class="menu__img"
+          />
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section
+        class="main__section exhibitions"
+        id="exhibitions"
+      >
+        <div class="container">
+          <div class="exhibitions__top-wrapper">
+            <h2 class="exhibitions__title">Current Exhibitions</h2>
+            <a
+              href="https://arolsen-archives.org/uk/participate/stolenmemory/online-exhibitions-poster-exhibitions/"
+              class="exhibitions__archive exhibitions__archive--top"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Exhibition Archive ->
+            </a>
+          </div>
+          <div class="exhibitions__articles">
+            <article class="exhibitions__item exhibition">
+              <div class="exhibition__img-wrapper">
+                <img
+                  src="/Museum_2/assets/exhibitions-img-1-DyVe2K7Q.png"
+                  alt="Exhibitions Image 1"
+                  class="exhibition__img"
+                />
+              </div>
+              <span class="exhibition__time">11.07 - 22.09</span>
+              <h3 class="exhibition__name">Curated Exhibition "Angels"</h3>
+              <p class="exhibition__descr">
+                The "Angels" exhibition project is a landmark event for
+                Ukrainian culture and, at the same time, the largest...
+              </p>
+              <a
+                href="https://vogue.ua/article/culture/art/must-see-kurator-pavel-gudimov-o-rabote-nad-vystavkoy-angely-vo-lvove-35909.html"
+                class="exhibition__buy-button"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buy a Ticket
+              </a>
+            </article>
+            <article class="exhibitions__item exhibition">
+              <div class="exhibition__img-wrapper">
+                <img
+                  src="/Museum_2/assets/exhibitions-img-2-DOrx7GY-.png"
+                  alt="Exhibitions Image 2"
+                  class="exhibition__img"
+                />
+              </div>
+              <span class="exhibition__time">Permanent</span>
+              <h3 class="exhibition__name">Art of the 20th - 21st centuries</h3>
+              <p class="exhibition__descr">
+                Landmark works by Alla Horska, Mykola Samokysh, Fedir Krychevsky
+                and other artists.
+              </p>
+              <a
+                href="https://vogue.ua/article/culture/art/must-see-kurator-pavel-gudimov-o-rabote-nad-vystavkoy-angely-vo-lvove-35909.html"
+                class="exhibition__buy-button"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buy a Ticket
+              </a>
+            </article>
+          </div>
+          <a
+            href="https://arolsen-archives.org/uk/participate/stolenmemory/online-exhibitions-poster-exhibitions/"
+            class="exhibitions__archive exhibitions__archive--bottom"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Exhibition Archive ->
+          </a>
+        </div>
+      </section>
+
+      <section
+        class="main__section events"
+        id="events"
+      >
+        <div class="container">
+          <div class="events__top-wrapper">
+            <h2 class="events__title">Upcoming Events</h2>
+            <a
+              href="https://arolsen-archives.org/uk/participate/stolenmemory/online-exhibitions-poster-exhibitions/"
+              class="events__calendar events__calendar--top"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Events Calendar ->
+            </a>
+          </div>
+          <div class="events__articles">
+            <article class="events__article">
+              <img
+                src="/Museum_2/assets/events-img-1-CzKevLVC.png"
+                alt="Coming Events Image 1"
+                class="events__image"
+              />
+              <div class="events__text-content">
+                <span class="events__dates">14.08 at 13:00</span>
+                <h3 class="events__event-name">
+                  Curator Tours by Pavlo Hudimov
+                </h3>
+                <p class="events__descr">
+                  The secrets of preparation, the stories behind the exhibits,
+                  the magic of the event unfolding before and during your
+                  visit...
+                </p>
+                <a
+                  href="https://www.facebook.com/events/393396194863586/398279191041953/"
+                  class="events__registrate-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Register
+                </a>
+              </div>
+            </article>
+            <article class="events__article">
+              <img
+                src="/Museum_2/assets/events-img-2-Br2qbpkx.png"
+                alt="Coming Events Image 2"
+                class="events__image"
+              />
+              <div class="events__text-content">
+                <span class="events__dates">16.08 at 13:00</span>
+                <h3 class="events__event-name">
+                  Workshop "Journey to Australia"
+                </h3>
+                <p class="events__descr">
+                  This Sunday at 14:00, art travelers await the final stop of
+                  their round-the-world journey - Australia.
+                </p>
+                <a
+                  href="https://vseosvita.ua/library/maister-klas-podorozh-do-avstralii-ta-okeanii-605900.html"
+                  class="events__registrate-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Register
+                </a>
+              </div>
+            </article>
+          </div>
+          <a
+            href="https://arolsen-archives.org/uk/participate/stolenmemory/online-exhibitions-poster-exhibitions/"
+            class="events__calendar events__calendar--bottom"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Events Calendar ->
+          </a>
+        </div>
+      </section>
+
+      <section class="main__section visit">
+        <div class="visit__back-img"></div>
+        <div class="container">
+          <div class="visit__text-content">
+            <h2 class="visit__title">
+              Plan
+              <br />
+              your visit to the museum
+            </h2>
+            <p class="visit__descr">
+              Choose a convenient day, register for events that interest you,
+              buy a ticket in advance so that nothing stops you from enjoying
+              art
+            </p>
+            <a
+              href="https://tickets.nmiu.org/"
+              class="visit__start-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Start
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="main__section news"
+        id="news"
+      >
+        <div class="container">
+          <div class="news__top-wrapper">
+            <h2 class="news__title">News</h2>
+            <a
+              href="https://kyiv-cat.show/"
+              class="news__all-news news__all-news--top"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              All News ->
+            </a>
+          </div>
+
+          <div class="news__articles">
+            <div class="news__article">
+              <img
+                src="/Museum_2/assets/news-img-1-Di1dSq_G.png"
+                alt="News Image 1"
+                class="news__img"
+              />
+              <span class="news__date">August 9, 2019</span>
+              <h3 class="news__article-name">Winner Announcement</h3>
+              <p class="news__text-promo">
+                Friends, today is Friday! And that means it's time to announce
+                the giveaway winner...
+              </p>
+            </div>
+
+            <div class="news__article">
+              <img
+                src="/Museum_2/assets/news-img-2-z-NDx6oP.png"
+                alt="News Image 2"
+                class="news__img"
+              />
+              <span class="news__date">August 9, 2019</span>
+              <h3 class="news__article-name">International Cat Day</h3>
+              <p class="news__text-promo">
+                A museum with lions simply can't let International Cat Day pass
+                by!
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="https://kyiv-cat.show/"
+            class="news__all-news news__all-news--bottom"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            All News ->
+          </a>
+        </div>
+      </section>
+
+      <section class="main__section subscribe">
+        <div class="container">
+          <div class="subscribe__top-content">
+            <h2 class="subscribe__title">Subscribe to the Digest</h2>
+            <p class="subscribe__info">
+              Be the first to learn about museum news and giveaways, get
+              invitations to events, and read articles from curators
+            </p>
+          </div>
+
+          <form
+            action="#"
+            class="subscribe__form"
+            method="post"
+            autocomplete="off"
+            onsubmit="
+              this.reset();
+              return false;
+            "
+          >
+            <div class="subscribe__form-field">
+              <label
+                for="email"
+                class="subscribe__form-label"
+              >
+                Email
+              </label>
+              <input
+                type="email"
+                id="email"
+                placeholder="e-mail"
+                class="subscribe__form-input"
+                required
+              />
+
+              <button
+                class="subscribe__form-submit"
+                type="submit"
+              >
+                Subscribe
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__flex-container">
+          <div class="footer__contacts">
+            <h3 class="footer__subtitle">Contacts</h3>
+            <div class="footer__links-wrapper">
+              <a
+                href="https://www.google.com/search?q=%D0%B2%D1%83%D0%BB.+%D0%9C.+%D0%93%D1%80%D1%83%D1%88%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C+6&oq=%D0%B2%D1%83%D0%BB.+%D0%9C.+%D0%93%D1%80%D1%83%D1%88%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C+6&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzY3M2owajeoAgCwAgA&sourceid=chrome&ie=UTF-8&safe=strict#smwie=1"
+                class="footer__address footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Kyiv,
+                <br />
+                M. Hrushevskoho St., 6
+              </a>
+              <div class="footer__telephones">
+                <a
+                  href="tel:2781357"
+                  class="footer__call footer__link"
+                >
+                  tel. 278-13-57,
+                </a>
+                <a
+                  href="tel:2787454"
+                  class="footer__call footer__link"
+                >
+                  278-74-54
+                </a>
+              </div>
+              <a
+                href="mailto:info@namu.kiev.ua"
+                class="footer__email footer__link"
+              >
+                info@namu.kiev.ua
+              </a>
+            </div>
+            <div class="footer__socials">
+              <ul class="footer__socials-list">
+                <li class="footer__socials-item">
+                  <a
+                    href="https://www.facebook.com/"
+                    class="footer__socials-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M7.90909%2010.9434V20H11.5455V10.9434H14.2727L15%207.16981H11.5455V4.5283C11.5455%203.96226%2012.0909%203.39623%2012.6364%203.39623H15V0H10.8182C9.90909%200%207.90909%201.32075%207.90909%203.39623V7.16981H5V10.9434H7.90909Z'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+                      alt="Facebook Icon"
+                      class="footer__socials-img"
+                    />
+                  </a>
+                </li>
+                <li class="footer__socials-item">
+                  <a
+                    href="https://x.com/"
+                    class="footer__socials-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M3.78947%2015.9669C2.94737%2016.4548%200.912281%2016.4412%200%2016.3734C0.421053%2016.78%203.57895%2018%206.52632%2018C9.47368%2018%2011.5789%2017.5934%2015.1579%2014.3408C18.0211%2011.7387%2018.3158%207.971%2018.1053%206.41244L20%204.37953H18.3158L19.3684%202.34663C18.5965%202.82095%2017.0105%203.64763%2016.8421%203.15973C16.6316%202.54986%2013.6842%201.12682%2011.1579%202.75314C9.13684%204.0542%209.47368%205.80257%209.68421%207.22553C5.89474%206.81902%201.05263%202.75314%201.05263%202.75314C-0.122503%204.86053%201.46337%207.41233%202.09911%208.43529L2.10526%208.4452L0.631579%208.03862C0.631579%209.82757%202.31579%2011.0881%203.15789%2011.6978H1.89474C2.56842%2013.4867%204.70175%2014.4761%205.68421%2014.7471C5.40351%2014.9504%204.63158%2015.479%203.78947%2015.9669Z'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+                      alt="X Icon"
+                      class="footer__socials-img"
+                    />
+                  </a>
+                </li>
+                <li class="footer__socials-item">
+                  <a
+                    href="https://web.telegram.org/a/"
+                    class="footer__socials-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M7.62887%2017.4639L10.9278%2014.2887L16.4948%2019.0515L20%200L0%208.16495L5.56701%2010.8866L7.62887%2017.4639ZM8.0412%2015.6495V12.0207L16.4948%203.85572L6.18553%2010.433L8.0412%2016.1031V15.6495Z'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+                      alt="Telegram Icon"
+                      class="footer__socials-img"
+                    />
+                  </a>
+                </li>
+                <li class="footer__socials-item">
+                  <a
+                    href="https://www.instagram.com/"
+                    class="footer__socials-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M1%2014.2442V3.56977C1%202.38372%202.38372%201%203.76744%201H15.2326C16.814%201%2018%202.5814%2018%204.36047V15.0349C18%2016.2209%2017.0116%2018%2014.8372%2018H4.95349C2.77907%2018%201%2016.4186%201%2014.2442ZM9.50003%206.54189C7.8663%206.54189%206.54189%207.8663%206.54189%209.50003C6.54189%2011.1338%207.8663%2012.4582%209.50003%2012.4582C11.1338%2012.4582%2012.4582%2011.1338%2012.4582%209.50003C12.4582%207.8663%2011.1338%206.54189%209.50003%206.54189ZM5.34189%209.50003C5.34189%207.20356%207.20356%205.34189%209.50003%205.34189C11.7965%205.34189%2013.6582%207.20356%2013.6582%209.50003C13.6582%2011.7965%2011.7965%2013.6582%209.50003%2013.6582C7.20356%2013.6582%205.34189%2011.7965%205.34189%209.50003ZM14.0466%205.5465C14.5924%205.5465%2015.035%205.10399%2015.035%204.55813C15.035%204.01226%2014.5924%203.56976%2014.0466%203.56976C13.5007%203.56976%2013.0582%204.01226%2013.0582%204.55813C13.0582%205.10399%2013.5007%205.5465%2014.0466%205.5465Z'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+                      alt="Instagram Icon"
+                      class="footer__socials-img"
+                    />
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer__schedule">
+            <h3 class="footer__subtitle">Opening Hours</h3>
+            <ul class="footer__schedule-list">
+              <li class="footer__schedule-list-item">MON: Closed</li>
+              <li class="footer__schedule-list-item">TUE: Closed</li>
+              <li class="footer__schedule-list-item">WED: 10:00 - 17:00</li>
+              <li class="footer__schedule-list-item">THU: 10:00 - 17:00</li>
+              <li class="footer__schedule-list-item">FRI: 12:00 - 19:00</li>
+              <li class="footer__schedule-list-item">SAT: 11:00 - 18:00</li>
+              <li class="footer__schedule-list-item">SUN: 10:00 - 17:00</li>
+            </ul>
+          </div>
+          <div class="footer__nav">
+            <h3 class="footer__subtitle">Home</h3>
+            <ul class="footer__nav-list">
+              <li class="footer__nav-item">
+                <a
+                  href="#exhibitions"
+                  class="footer__nav-link"
+                >
+                  Exhibitions
+                </a>
+              </li>
+              <li class="footer__nav-item">
+                <a
+                  href="#events"
+                  class="footer__nav-link"
+                >
+                  Events
+                </a>
+              </li>
+              <li class="footer__nav-item">
+                <a
+                  href="#news"
+                  class="footer__nav-link"
+                >
+                  News
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom-bar">
+          <div class="footer__service-info">
+            <a
+              href="https://www.copyright.gov/what-is-copyright/"
+              class="footer__copyright"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              © 2010 — 2020
+            </a>
+            <a
+              href="https://termly.io/resources/articles/privacy-policy-vs-terms-and-conditions/"
+              class="footer__privacy-terms"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Privacy — Terms
+            </a>
+          </div>
+
+          <a
+            href="#"
+            class="footer__arrow-up-link"
+          >
+            <img
+              src="data:image/svg+xml,%3csvg%20width='30'%20height='30'%20viewBox='0%200%2030%2030'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M15%2024.9998V4.99976'%20stroke='%23F1F5F4'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M6.25%2013.7498L15%204.99976L23.75%2013.7498'%20stroke='%23F1F5F4'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e"
+              alt="Button Scroll Up"
+              class="footer__arrow-up-img"
+            />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
